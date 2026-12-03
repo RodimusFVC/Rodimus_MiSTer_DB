@@ -45,7 +45,7 @@ CORES = [
     ('Arcade-Galaga_MiSTer', 'Arcade'),
     ('Arcade-Galaxian_MiSTer', 'Arcade'),
     ('Arcade-Gottlieb_MiSTer', 'Arcade'),
-    ('Arcade-Irem52_MiSTer', 'Arcade'),
+    ('Arcade-IremM52_MiSTer', 'Arcade'),
     ('Arcade-Kangaroo_MiSTer', 'Arcade'),
     ('Arcade-Konami82_MiSTer', 'Arcade'),
     ('Arcade-Kyugo_MiSTer', 'Arcade'),
