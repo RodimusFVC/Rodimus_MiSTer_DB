@@ -68,6 +68,7 @@ CORES = [
     ('Arcade-SegaSystem16_MiSTer', 'Arcade'),
     ('Arcade-SegaVICDual_MiSTer', 'Arcade'),
     ('Arcade-SNK6502_MiSTer', 'Arcade'),
+    ('Arcade-SNKZ80_MiSTer', 'Arcade'),
     ('Arcade-SpaceInvaders_MiSTer', 'Arcade'),
     ('Arcade-TaitoSJ_MiSTer', 'Arcade'),
     ('Arcade-TaitoZ80_MiSTer', 'Arcade'),
