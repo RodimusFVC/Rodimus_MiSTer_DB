@@ -38,6 +38,7 @@ CORES = [
     ('Arcade-BallyMidwayMCR_MiSTer', 'Arcade'),
     ('Arcade-BallySenteSAC1_MiSTer', 'Arcade'),
     ('Arcade-BluePrint_MiSTer', 'Arcade'),
+    ('Arcade-CapcomZ80_MiSTer', 'Arcade'),
     ('Arcade-Centipede_MiSTer', 'Arcade'),
     ('Arcade-ChampionBaseball_MiSTer', 'Arcade'),
     ('Arcade-CrazyClimber_MiSTer', 'Arcade'),
