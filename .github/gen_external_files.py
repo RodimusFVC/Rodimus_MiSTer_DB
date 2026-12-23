@@ -63,6 +63,7 @@ CORES = [
     ('Arcade-Nintendo_MiSTer', 'Arcade'),
     ('Arcade-NintendoPC_MiSTer', 'Arcade'),
     ('Arcade-NintendoVS_MiSTer', 'Arcade'),
+    ('Arcade-PacificNovelty_MiSTer', 'Arcade'),
     ('Arcade-Pacman_MiSTer', 'Arcade'),
     ('Arcade-Phoenix_MiSTer', 'Arcade'),
     ('Arcade-PolePosition_MiSTer', 'Arcade'),
