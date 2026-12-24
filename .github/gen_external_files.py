@@ -85,6 +85,7 @@ CORES = [
     ('Arcade-Technos6809_MiSTer', 'Arcade'),
     ('Arcade-Technos68K_MiSTer', 'Arcade'),
     ('Arcade-TehkanZ80_MiSTer', 'Arcade'),
+    ('Arcade-Toaplan68K_MiSTer', 'Arcade'),
     ('Arcade-ToaplanZ80_MiSTer', 'Arcade'),
     ('Arcade-Universal_MiSTer', 'Arcade'),
     ('Arcade-UPLFramebuffer_MiSTer', 'Arcade'),
