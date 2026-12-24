@@ -49,6 +49,7 @@ CORES = [
     ('Arcade-Exidy_MiSTer', 'Arcade'),
     ('Arcade-Galaga_MiSTer', 'Arcade'),
     ('Arcade-Galaxian_MiSTer', 'Arcade'),
+    ('Arcade-GamePlan_MiSTer', 'Arcade'),
     ('Arcade-Gottlieb_MiSTer', 'Arcade'),
     ('Arcade-IremM10_MiSTer', 'Arcade'),
     ('Arcade-IremM52_MiSTer', 'Arcade'),
