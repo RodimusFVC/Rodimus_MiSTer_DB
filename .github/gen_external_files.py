@@ -83,6 +83,7 @@ CORES = [
     ('Arcade-TaitoZ80_MiSTer', 'Arcade'),
     ('Arcade-Technos6502_MiSTer', 'Arcade'),
     ('Arcade-Technos6809_MiSTer', 'Arcade'),
+    ('Arcade-Technos68K_MiSTer', 'Arcade'),
     ('Arcade-TehkanZ80_MiSTer', 'Arcade'),
     ('Arcade-ToaplanZ80_MiSTer', 'Arcade'),
     ('Arcade-Universal_MiSTer', 'Arcade'),
